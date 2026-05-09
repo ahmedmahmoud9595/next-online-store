@@ -1,0 +1,117 @@
+[{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b2"
+  },
+  "name": "Beverages",
+  "description": "Drinks including juices and soft beverages.",
+  "slug": "beverages",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b3"
+  },
+  "name": "Beauty",
+  "description": "Makeup and cosmetic products including lipstick, mascara, and powders.",
+  "slug": "beauty",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b4"
+  },
+  "name": "Condiments",
+  "description": "Flavor enhancers like honey and sauces.",
+  "slug": "condiments",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b5"
+  },
+  "name": "Cooking Essentials",
+  "description": "Cooking oils and basic kitchen ingredients.",
+  "slug": "cooking-essentials",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b6"
+  },
+  "name": "Dairy",
+  "description": "Dairy-related items including eggs and similar products.",
+  "slug": "dairy",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b7"
+  },
+  "name": "Desserts",
+  "description": "Sweet treats including ice cream and similar products.",
+  "slug": "desserts",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b8"
+  },
+  "name": "Fruits",
+  "description": "Fresh fruits like apples, kiwi, and other natural produce.",
+  "slug": "fruits",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183b9"
+  },
+  "name": "Fragrances",
+  "description": "Perfumes and personal fragrances.",
+  "slug": "fragrances",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183ba"
+  },
+  "name": "Furniture",
+  "description": "Home and office furniture including beds, chairs, and tables.",
+  "slug": "furniture",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183bb"
+  },
+  "name": "Meat",
+  "description": "Fresh meat products including beef, chicken, and poultry.",
+  "slug": "meat",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183bc"
+  },
+  "name": "Pet Supplies",
+  "description": "Food and essentials for pets like cats and dogs.",
+  "slug": "pet-supplies",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183bd"
+  },
+  "name": "Seafood",
+  "description": "Fish and seafood products.",
+  "slug": "seafood",
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe0c2f62ce12d081d183be"
+  },
+  "name": "Vegetables",
+  "description": "Fresh vegetables including peppers, cucumbers, and greens.",
+  "slug": "vegetables",
+  "isActive": true
+}]

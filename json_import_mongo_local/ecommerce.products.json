@@ -1,0 +1,514 @@
+[{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18392"
+  },
+  "name": "Essence Mascara Lash Princess",
+  "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+  "price": 9.99,
+  "stock": 99,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b3"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18393"
+  },
+  "name": "Eyeshadow Palette with Mirror",
+  "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+  "price": 19.99,
+  "stock": 34,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b3"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18394"
+  },
+  "name": "Powder Canister",
+  "description": "Finely milled setting powder designed to set makeup and control shine with a matte finish.",
+  "price": 14.99,
+  "stock": 89,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b3"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18395"
+  },
+  "name": "Red Lipstick",
+  "description": "Classic bold lipstick with a creamy, pigmented, long-lasting formula.",
+  "price": 12.99,
+  "stock": 91,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b3"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18396"
+  },
+  "name": "Red Nail Polish",
+  "description": "Glossy red nail polish with quick-drying salon-quality finish.",
+  "price": 8.99,
+  "stock": 79,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b3"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18397"
+  },
+  "name": "Calvin Klein CK One",
+  "description": "Classic unisex fragrance with a fresh and clean scent.",
+  "price": 49.99,
+  "stock": 29,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b9"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18398"
+  },
+  "name": "Chanel Coco Noir Eau De",
+  "description": "Elegant fragrance with grapefruit, rose, and sandalwood notes.",
+  "price": 129.99,
+  "stock": 58,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b9"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d18399"
+  },
+  "name": "Dior J'adore",
+  "description": "Floral fragrance with ylang-ylang, rose, and jasmine notes.",
+  "price": 89.99,
+  "stock": 98,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b9"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d1839a"
+  },
+  "name": "Dolce Shine Eau de",
+  "description": "Fruity fragrance with mango, jasmine, and blonde woods.",
+  "price": 69.99,
+  "stock": 4,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b9"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d1839b"
+  },
+  "name": "Gucci Bloom Eau de",
+  "description": "Floral fragrance with tuberose, jasmine, and creeper notes.",
+  "price": 79.99,
+  "stock": 91,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b9"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d1839c"
+  },
+  "name": "Annibale Colombo Bed",
+  "description": "Luxury bed frame made with high-quality materials.",
+  "price": 1899.99,
+  "stock": 88,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183ba"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d1839d"
+  },
+  "name": "Annibale Colombo Sofa",
+  "description": "Premium sofa with elegant design and upholstery.",
+  "price": 2499.99,
+  "stock": 60,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183ba"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d1839e"
+  },
+  "name": "Bedside Table African Cherry",
+  "description": "Stylish bedside table with storage space.",
+  "price": 299.99,
+  "stock": 64,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183ba"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d1839f"
+  },
+  "name": "Knoll Saarinen Executive Conference Chair",
+  "description": "Ergonomic modern office chair with timeless design.",
+  "price": 499.99,
+  "stock": 26,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183ba"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a0"
+  },
+  "name": "Wooden Bathroom Sink With Mirror",
+  "description": "Stylish wooden bathroom sink with matching mirror.",
+  "price": 799.99,
+  "stock": 7,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183ba"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a1"
+  },
+  "name": "Apple",
+  "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+  "price": 1.99,
+  "stock": 8,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b8"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a2"
+  },
+  "name": "Beef Steak",
+  "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+  "price": 12.99,
+  "stock": 86,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183bb"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a3"
+  },
+  "name": "Cat Food",
+  "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+  "price": 8.99,
+  "stock": 46,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183bc"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a4"
+  },
+  "name": "Chicken Meat",
+  "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+  "price": 9.99,
+  "stock": 97,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183bb"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/2.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a5"
+  },
+  "name": "Cooking Oil",
+  "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+  "price": 4.99,
+  "stock": 10,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b5"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a6"
+  },
+  "name": "Cucumber",
+  "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+  "price": 1.49,
+  "stock": 84,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183be"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a7"
+  },
+  "name": "Dog Food",
+  "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+  "price": 10.99,
+  "stock": 71,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183bc"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a8"
+  },
+  "name": "Eggs",
+  "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+  "price": 2.99,
+  "stock": 9,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b6"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183a9"
+  },
+  "name": "Fish Steak",
+  "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+  "price": 14.99,
+  "stock": 74,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183bd"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183aa"
+  },
+  "name": "Green Bell Pepper",
+  "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+  "price": 1.29,
+  "stock": 33,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183be"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183ab"
+  },
+  "name": "Green Chili Pepper",
+  "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+  "price": 0.99,
+  "stock": 3,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183be"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183ac"
+  },
+  "name": "Honey Jar",
+  "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+  "price": 6.99,
+  "stock": 34,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b4"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183ad"
+  },
+  "name": "Ice Cream",
+  "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+  "price": 5.49,
+  "stock": 27,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b7"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/2.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/3.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/4.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183ae"
+  },
+  "name": "Juice",
+  "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+  "price": 3.99,
+  "stock": 50,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b2"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "69fe09e662ce12d081d183af"
+  },
+  "name": "Kiwi",
+  "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+  "price": 2.49,
+  "stock": 99,
+  "category": {
+    "$oid": "69fe0c2f62ce12d081d183b8"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp"
+  ],
+  "isFeatured": false,
+  "isActive": true
+}]

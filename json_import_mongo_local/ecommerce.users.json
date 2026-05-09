@@ -1,0 +1,55 @@
+[{
+  "_id": {
+    "$oid": "69fdd3c629476e5a6110191f"
+  },
+  "name": "test1",
+  "email": "test1@example.com",
+  "phone": "01234567890",
+  "password": "$2b$12$jico2Dbp/IR5VFNS5ItkIuqoK6AveLwJYNOA5ZjbMGOW54nxl2oeu",
+  "role": "admin",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-05-08T12:15:02.103Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T12:15:02.103Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69fdd996ac07876ebe59b4c5"
+  },
+  "name": "test2",
+  "email": "test2@example.com",
+  "phone": "01234567891",
+  "password": "$2b$12$ZNaeeL24TNx7oaU9fz5ZB.bzY8GEEnCd56ENGjlLbAWvCoxmtvNuS",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-05-08T12:39:50.642Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T12:39:50.642Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69fe3d2a0278727a37adb11f"
+  },
+  "name": "test3",
+  "email": "test3@example.com",
+  "phone": "01234567892",
+  "password": "$2b$12$nhhH6xyNCO4GuWdUR9eq7eA9jivbM5q4crj87Uck1TLcNpZD8qVzC",
+  "role": "customer",
+  "isActive": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2026-05-08T19:44:42.117Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T19:44:42.117Z"
+  },
+  "__v": 0
+}]

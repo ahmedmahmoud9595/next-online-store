@@ -1,0 +1,195 @@
+[{
+  "_id": {
+    "$oid": "69fe2498d0fffb6d407ba4bf"
+  },
+  "user": {
+    "$oid": "69fdd996ac07876ebe59b4c5"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "69fe09e662ce12d081d18392"
+      },
+      "quantity": 5,
+      "price": 9.99,
+      "_id": {
+        "$oid": "69fe2498d0fffb6d407ba4c0"
+      }
+    }
+  ],
+  "totalAmount": 49.95,
+  "paymentStatus": "completed",
+  "paymentMethod": "PayPal",
+  "shippingAddress": {
+    "street": "123 Main St",
+    "city": "New York",
+    "country": "USA",
+    "zipCode": "10001"
+  },
+  "orderStatus": "processing",
+  "createdAt": {
+    "$date": "2026-05-08T17:59:52.856Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T17:59:56.112Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69fe25bb4896cd6d2c8fea2a"
+  },
+  "user": {
+    "$oid": "69fdd996ac07876ebe59b4c5"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "69fe09e662ce12d081d18392"
+      },
+      "quantity": 5,
+      "price": 9.99,
+      "_id": {
+        "$oid": "69fe25bb4896cd6d2c8fea2b"
+      }
+    },
+    {
+      "product": {
+        "$oid": "69fe09e662ce12d081d18393"
+      },
+      "quantity": 1,
+      "price": 19.99,
+      "_id": {
+        "$oid": "69fe25bb4896cd6d2c8fea2c"
+      }
+    }
+  ],
+  "totalAmount": 69.94,
+  "paymentStatus": "completed",
+  "paymentMethod": "PayPal",
+  "shippingAddress": {
+    "street": "123 Main St",
+    "city": "New York",
+    "country": "USA",
+    "zipCode": "10001"
+  },
+  "orderStatus": "processing",
+  "createdAt": {
+    "$date": "2026-05-08T18:04:43.627Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T18:04:46.101Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69fe273f4896cd6d2c8fea31"
+  },
+  "user": {
+    "$oid": "69fdd996ac07876ebe59b4c5"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "69fe09e662ce12d081d18392"
+      },
+      "quantity": 1,
+      "price": 9.99,
+      "_id": {
+        "$oid": "69fe273f4896cd6d2c8fea32"
+      }
+    }
+  ],
+  "totalAmount": 9.99,
+  "paymentStatus": "completed",
+  "paymentMethod": "PayPal",
+  "shippingAddress": {
+    "street": "123 Main St",
+    "city": "New York",
+    "country": "USA",
+    "zipCode": "10001"
+  },
+  "orderStatus": "processing",
+  "createdAt": {
+    "$date": "2026-05-08T18:11:11.124Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T18:11:12.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ff55ffbda1eb9f4423bdeb"
+  },
+  "user": {
+    "$oid": "69fdd3c629476e5a6110191f"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "69fe09e662ce12d081d183a1"
+      },
+      "quantity": 3,
+      "price": 1.99,
+      "_id": {
+        "$oid": "69ff55ffbda1eb9f4423bdec"
+      }
+    }
+  ],
+  "totalAmount": 5.97,
+  "paymentStatus": "completed",
+  "paymentMethod": "PayPal",
+  "shippingAddress": {
+    "street": "123 Main St",
+    "city": "New York",
+    "country": "USA",
+    "zipCode": "10001"
+  },
+  "orderStatus": "processing",
+  "createdAt": {
+    "$date": "2026-05-09T15:42:55.364Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-09T15:42:56.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69ff58fbc5b376dbc91ecfd9"
+  },
+  "user": {
+    "$oid": "69fdd996ac07876ebe59b4c5"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "69fe09e662ce12d081d18394"
+      },
+      "quantity": 1,
+      "price": 14.99,
+      "_id": {
+        "$oid": "69ff58fbc5b376dbc91ecfda"
+      }
+    }
+  ],
+  "totalAmount": 14.99,
+  "paymentStatus": "pending",
+  "paymentMethod": "PayPal",
+  "shippingAddress": {
+    "street": "123 Main St",
+    "city": "New York",
+    "country": "USA",
+    "zipCode": "10001"
+  },
+  "orderStatus": "processing",
+  "createdAt": {
+    "$date": "2026-05-09T15:55:39.383Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-09T15:55:39.383Z"
+  },
+  "__v": 0
+}]

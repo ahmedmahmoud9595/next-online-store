@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "69fe44b6eccea92b36182977"
+  },
+  "subject": "test1",
+  "message": "Test1 message",
+  "recipients": "admins",
+  "createdAt": {
+    "$date": "2026-05-08T20:16:54.602Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T20:16:54.602Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69fe44cceccea92b36182978"
+  },
+  "subject": "test2",
+  "message": "Test2 message",
+  "recipients": "customers",
+  "createdAt": {
+    "$date": "2026-05-08T20:17:16.355Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-08T20:17:16.355Z"
+  },
+  "__v": 0
+}]
